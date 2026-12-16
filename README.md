@@ -6,7 +6,7 @@
 - 문구 원본: `build/content.py` (세 언어 한곳). 고친 뒤 `python3 build/build.py`로 페이지를 다시 만듭니다.
 - 디자인: `assets/styles.css`, 메뉴 동작: `assets/script.js`
 - 예전 ChatGPT Sites 주소의 `/gallery/` `/features/` `/updates/`는 같은 언어 첫 화면으로 넘어갑니다.
-- 사용자 도메인: DNS를 GitHub Pages로 바꾼 **뒤에** `CNAME`(akashalibrary.com)을 추가하고 Pages 설정에서 HTTPS를 켭니다. 먼저 넣으면 github.io 주소가 아직 옛 사이트를 가리키는 akashalibrary.com으로 넘어가 새 화면을 확인할 수 없어요.
+- 사용자 도메인: `CNAME`(akashalibrary.com). Cloudflare DNS 루트 A 기록 4개가 GitHub Pages(185.199.108~111.153, DNS only)를 가리킵니다(2026-12-16 전환).
 
 ## 내용의 출처
 - 첫 문장과 네 가지 이야기(여운·그때·열쇠·오래): 기존 akashalibrary.com(ChatGPT Sites 버전 31) 원문 그대로.
